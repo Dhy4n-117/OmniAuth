@@ -1,0 +1,25 @@
+# Exclude all wordlists and dictionaries to prevent leaking sensitive info
+*.txt
+*.csv
+*.lst
+*.dict
+
+# Exception for the example dummy wordlist included for demonstration
+!example_wordlist.txt
+
+# Python environment
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+*.pyo
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs and outputs
+*.log
+*.out

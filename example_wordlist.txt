@@ -1,0 +1,10 @@
+root
+admin
+test
+user
+guest
+123456
+password
+admin123
+qwerty
+toor
